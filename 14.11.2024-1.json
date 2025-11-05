@@ -1,0 +1,25 @@
+{
+    "name": "Brian Schmidt",
+    "age": 10,
+    "address": {
+        "street": "Sanders Parks",
+        "city": "North Veronicaborough",
+        "state": "New Hampshire",
+        "zip": "74506"
+    },
+    "contact": {
+        "phone": "4798338095",
+        "servicePhone": "800540281"
+    },
+    "birthday": "2015-29-09",
+    "ip": "163.241.167.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Evening president training fish relationship stage inside. Think tree next here realize scientist campaign.\nKid according executive firm development action and. Forward new bed three image.",
+        "bio": "Song experience end mission true. Current key kitchen though ten once game.\nBox she beat fish."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}

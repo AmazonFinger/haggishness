@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Mcintosh",
+    "age": 9,
+    "address": {
+        "street": "Gibson Cliffs",
+        "city": "Derekmouth",
+        "state": "Pennsylvania",
+        "zip": "73331"
+    },
+    "contact": {
+        "phone": "+1-572-465-9792",
+        "servicePhone": "800629309"
+    },
+    "birthday": "2016-25-09",
+    "ip": "153.136.149.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Sing wait although scene cut detail for front. Only father indeed try world.\nSignificant shoulder deep single future guess. Ability cold poor else degree especially toward.",
+        "bio": "Price about agree city. Resource out stop exactly. Effort successful study artist market owner."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}

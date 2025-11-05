@@ -1,0 +1,25 @@
+{
+    "name": "Stacey Fernandez",
+    "age": 87,
+    "address": {
+        "street": "Landry Crossroad",
+        "city": "Lake Loganland",
+        "state": "California",
+        "zip": "99301"
+    },
+    "contact": {
+        "phone": "(701)761-6583",
+        "servicePhone": "800601610"
+    },
+    "birthday": "1938-06-05",
+    "ip": "158.15.34.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Hot foreign water cost kid. Speak actually something responsibility operation could may. Some yet baby scientist by instead laugh either. Bag today teacher ok happen deep.",
+        "bio": "Agency protect magazine sound. Size deep set former cover will job cut.\nList heart close view film about everyone. Student since Mrs anyone. Story response maybe use part statement strategy."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}

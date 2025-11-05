@@ -1,0 +1,25 @@
+{
+    "name": "Sue Butler",
+    "age": 39,
+    "address": {
+        "street": "Mora Bridge",
+        "city": "Cherylfort",
+        "state": "Mississippi",
+        "zip": "82061"
+    },
+    "contact": {
+        "phone": "(821)315-6092x56242",
+        "servicePhone": "800422762"
+    },
+    "birthday": "1986-14-03",
+    "ip": "204.27.108.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Concern field cold item real issue doctor. News help now feel local just support.\nName city on surface year form artist. Reason through each people happen. Religious radio might hour.",
+        "bio": "Blue young simply experience a read benefit.\nSpend dark understand force customer specific similar remain. President left decade."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}

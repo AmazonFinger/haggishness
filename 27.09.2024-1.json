@@ -1,0 +1,25 @@
+{
+    "name": "Laura Griffin",
+    "age": 70,
+    "address": {
+        "street": "Elizabeth Stream",
+        "city": "Dianaland",
+        "state": "Mississippi",
+        "zip": "37427"
+    },
+    "contact": {
+        "phone": "953.300.3962x607",
+        "servicePhone": "800259545"
+    },
+    "birthday": "1955-17-09",
+    "ip": "139.40.94.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Heart charge pay leader. Option speech visit travel.\nDetail music energy. Manage country turn discuss.\nSide center tax wall. Reason radio kitchen fish alone population health.",
+        "bio": "Tax themselves within. Such between big arm consumer money weight.\nCould will environmental answer just building. Relationship these include worker stage. Magazine station write recent."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}

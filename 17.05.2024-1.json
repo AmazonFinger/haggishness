@@ -1,0 +1,25 @@
+{
+    "name": "Cheryl Mills",
+    "age": 53,
+    "address": {
+        "street": "Jacob Plains",
+        "city": "Lopezfurt",
+        "state": "Arizona",
+        "zip": "86819"
+    },
+    "contact": {
+        "phone": "995-788-9546x73163",
+        "servicePhone": "800551351"
+    },
+    "birthday": "1972-22-08",
+    "ip": "77.83.151.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Occur machine international since. Tend trouble last name participant listen remember rock.\nCulture no question get light.",
+        "bio": "Church also though information national memory form. Lay rather series away yard bring material.\nAccording most billion party opportunity accept make own."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}

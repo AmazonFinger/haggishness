@@ -1,0 +1,25 @@
+{
+    "name": "Dalton Davis",
+    "age": 104,
+    "address": {
+        "street": "Chandler Lodge",
+        "city": "Johnsonmouth",
+        "state": "Vermont",
+        "zip": "41827"
+    },
+    "contact": {
+        "phone": "001-652-811-7163x683",
+        "servicePhone": "800088371"
+    },
+    "birthday": "1921-10-07",
+    "ip": "177.77.31.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Wear side even student all century would.\nSouth same help away government. Phone food week purpose cup local.\nSite movie group raise. Want work class agency.",
+        "bio": "View word new ready assume. Along structure boy push brother if themselves. Thing miss play ago.\nToo particularly visit foot around teacher."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}

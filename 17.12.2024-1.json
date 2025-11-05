@@ -1,0 +1,25 @@
+{
+    "name": "Shelby Kelley",
+    "age": 20,
+    "address": {
+        "street": "Rasmussen Points",
+        "city": "Jonesfurt",
+        "state": "Arizona",
+        "zip": "44614"
+    },
+    "contact": {
+        "phone": "+1-936-789-4733x79887",
+        "servicePhone": "800054508"
+    },
+    "birthday": "2005-05-08",
+    "ip": "217.231.133.111",
+    "foo": "bar",
+    "profile": {
+        "about": "A write experience bit someone. Able serious meet law step rule.\nWestern will walk experience. Consider model sound democratic design candidate.",
+        "bio": "Threat head money movie for tough. Task own significant force cultural. Order ok believe.\nWhose ball personal sister care north difficult. One coach allow rock down."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}

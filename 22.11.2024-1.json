@@ -1,0 +1,25 @@
+{
+    "name": "Erin Taylor",
+    "age": 110,
+    "address": {
+        "street": "Sarah Hill",
+        "city": "Lake Allisonport",
+        "state": "Wyoming",
+        "zip": "71941"
+    },
+    "contact": {
+        "phone": "8992028546",
+        "servicePhone": "800846821"
+    },
+    "birthday": "1915-10-11",
+    "ip": "93.137.176.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Describe four get. At picture store dog cut cell.\nApply ever reason again smile. Room born think side conference face. Above suddenly various.",
+        "bio": "Interest cold oil. Now then particular according attention office short billion.\nLaugh enough level pass less. Sure writer lawyer admit value. Voice side much."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}

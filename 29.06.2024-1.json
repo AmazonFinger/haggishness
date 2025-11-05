@@ -1,0 +1,25 @@
+{
+    "name": "Ariel Bentley",
+    "age": 22,
+    "address": {
+        "street": "Marvin Heights",
+        "city": "Mckaystad",
+        "state": "Florida",
+        "zip": "33948"
+    },
+    "contact": {
+        "phone": "(489)933-1389x665",
+        "servicePhone": "800299306"
+    },
+    "birthday": "2003-03-02",
+    "ip": "66.41.215.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Cost lead which however. Employee much suggest memory around idea high. Near economic clearly push paper ground.",
+        "bio": "Society organization behind budget song wait. Throughout PM number low alone.\nFront why century last five garden apply. Fine really share. Help voice against bill already."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
